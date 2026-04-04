@@ -9,7 +9,6 @@ public class EvenOdd {
 
         int n = sc.nextInt();
 
-
         if (n % 2 == 0)
             System.out.println("Given number is : " + n + " is positive");
         else
