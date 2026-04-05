@@ -3,17 +3,17 @@ pipeline {
     stages {
         stage('Build') {
             steps {
-                echo 'Building...'
+                echo 'In Step 1...'
             }
         }
         stage('Test') {
             steps {
-                echo 'Running tests...'
+                echo 'In Step 2...'
             }
         }
         stage('Deploy') {
             steps {
-                echo 'Deploying...'
+                echo 'In Step 3...'
             }
         }
     }
