@@ -12,5 +12,7 @@ public class SquareNumber {
         int square = number * number;
         System.out.println("Square of the given number : " + number + " is " + square);
         sc.close();
+
+        
     }
 }
